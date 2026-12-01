@@ -16,7 +16,7 @@ from telebot.types import InlineKeyboardMarkup, InlineKeyboardButton
 BOT_TOKEN = os.environ.get("BOT_TOKEN", "9235999220:AAF4TPOGuuoUgqJ4tHVTmdS5rsqnbMJbZws")
 API_ID = os.environ.get("API_ID", "34186270")
 API_HASH = os.environ.get("API_HASH", "3e9e413e48101352dd2ac9912faf6ea3")
-ADMIN_IDS = [8938904718]
+ADMIN_IDS = [8927308711]
 CHANNEL_ID = "@Chirag_48776"
 OWNER_USERNAME = "@Kya_Karoge_Jaanke_Laadle"
 BRAND_NAME = "⧉ F F • G A M I N G • O N • F I R E ⧉"
